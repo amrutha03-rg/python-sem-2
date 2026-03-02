@@ -1,0 +1,6 @@
+a='trinadh'
+b=18
+c=3.14159
+print("my name is %s and %d years old"%(a,b))
+print('my name is {0} and {1} years old'.format(a,b))
+print(f'{c:.2f}')
